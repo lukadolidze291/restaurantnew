@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Tavola</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>La Tavola</h1>
+
+    <nav>
+        <ul id="categoryList"></ul>
+    </nav>
+
+    <div class="header-right">
+        <div id="authBtn" class="auth-nav" onclick="goToAuth()"></div>
+        <div class="cart-icon" onclick="window.location.href='kalata.html'">
+            <span class="kalatas">🛒 CART</span>
+        </div>
+    </div>
+</header>
+
+<div class="hero">
+    <h2>Authentic Italian Taste</h2>
+</div>
+
+<div class="filters">
+    <label class="checkbox">
+        <input type="checkbox" id="vegetarian">
+        Vegetarian
+    </label>
+    <label class="checkbox">
+        <input type="checkbox" id="nuts">
+        Contains Nuts
+    </label>
+    <div class="range-box">
+        <span>Spiciness</span>
+        <input type="range" id="sicxare" min="-1" max="4" value="-1">
+        <span id="spiceValue">All</span>
+    </div>
+    <button onclick="filter()">Apply</button>
+</div>
+
+<div class="container">
+    <section></section>
+</div>
+
+<footer>
+    <p>© 2026 La Tavola</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

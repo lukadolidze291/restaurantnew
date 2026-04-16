@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account – La Tavola</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+<header class="site-header">
+    <h1 onclick="window.location.href='index.html'" style="cursor:pointer">La Tavola</h1>
+    <nav>
+        <a href="index.html">← Home</a>
+    </nav>
+</header>
+
+<div class="page-wrap">
+
+
+    <div class="tabs">
+        <button class="tab active" id="tabLogin"    onclick="showTab('login')">Log In</button>
+        <button class="tab"        id="tabRegister" onclick="showTab('register')">Register</button>
+    </div>
+
+   
+    <form id="loginForm" onsubmit="logIn(event)" class="auth-form">
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Sign in to your account</p>
+        <input type="email"    placeholder="Email"    name="email"    required>
+        <input type="password" placeholder="Password" name="password" required>
+        <button type="submit">LOG IN</button>
+        <p class="switch-hint">No account? <span onclick="showTab('register')">Register here</span></p>
+    </form>
+
+
+    <form id="registerForm" onsubmit="register(event)" class="auth-form hidden">
+        <h2>Create Account</h2>
+        <p class="subtitle">Join La Tavola today</p>
+        <div class="two-col">
+            <input type="text"     placeholder="First Name" name="firstName" required>
+            <input type="text"     placeholder="Last Name"  name="lastName"  required>
+            <input type="password" minlength="8" placeholder="Password (8+ chars)" name="password" required>
+            <input type="email"    placeholder="Email"      name="email"     required>
+            <input type="number"   placeholder="Age"        name="age"       required>
+            <input type="text"     placeholder="Address"    name="address">
+            <input type="text"     value="+995" placeholder="Phone" name="phone">
+            <input type="text" name="avatar" placeholder="Avatar URL (optional)">
+            <input type="text"     placeholder="Zip Code"  name="zipcode">
+        </div>
+        <div class="gender-row">
+            <label><input name="gender" type="radio" value="MALE"> Male</label>
+            <label><input name="gender" type="radio" value="FEMALE"> Female</label>
+            <label><input name="gender" type="radio" value="OTHER"> Other</label>
+        </div>
+        <button type="submit">REGISTER</button>
+        <p class="switch-hint">Already have an account? <span onclick="showTab('login')">Log in</span></p>
+    </form>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="account.js"></script>
+</body>
+</html>

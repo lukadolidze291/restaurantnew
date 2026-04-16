@@ -1,0 +1,112 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f5f2;
+    color: #2c2c2c;
+    min-height: 100vh;
+}
+
+.site-header {
+    background: #1e1e1e;
+    color: white;
+    padding: 18px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.site-header h1 { font-family: 'Playfair Display', serif; }
+.site-header a { color: #ccc; text-decoration: none; font-size: 14px; }
+.site-header a:hover { color: white; }
+
+
+.page-wrap {
+    max-width: 520px;
+    margin: 48px auto;
+    padding: 0 16px;
+}
+
+
+.tabs {
+    display: flex;
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.tab {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    background: #e8e3de;
+    color: #666;
+    transition: 0.2s;
+}
+.tab.active {
+    background: white;
+    color: #c0392b;
+    font-weight: 600;
+}
+
+.auth-form {
+    background: white;
+    padding: 32px;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.auth-form.hidden { display: none; }
+.auth-form h2 { font-family: 'Playfair Display', serif; font-size: 24px; }
+.subtitle { color: #999; font-size: 13px; margin-top: -8px; }
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+input:focus { border-color: #c0392b; }
+
+.gender-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.gender-row label { display: flex; align-items: center; gap: 6px; cursor: pointer; font-size: 14px; }
+.gender-row input[type="radio"] { width: auto; accent-color: #c0392b; }
+
+button[type="submit"] {
+    background: #c0392b;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+button[type="submit"]:hover { background: #a93226; }
+
+.switch-hint { text-align: center; color: #999; font-size: 13px; }
+.switch-hint span { color: #c0392b; cursor: pointer; font-weight: 600; }
+.switch-hint span:hover { text-decoration: underline; }

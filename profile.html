@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile – La Tavola</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<header class="site-header">
+    <h1 onclick="window.location.href='index.html'" style="cursor:pointer">La Tavola</h1>
+    <nav>
+        <a href="index.html">← Back to Menu</a>
+    </nav>
+    <button class="logout-btn" onclick="logOUT()">Log Out</button>
+</header>
+
+<div class="page-wrap">
+
+  
+    <div class="profile-card" id="profileCard">
+        <div class="avatar-wrap">
+            <img id="avatarImg" src="" alt="Avatar">
+            <div class="avatar-initials" id="avatarInitials"></div>
+        </div>
+        <div class="profile-info" id="profileInfo">
+            <p>Loading...</p>
+        </div>
+    </div>
+
+
+    <div class="update-section">
+        <h3>Update Profile</h3>
+        <form id="updateForm" onsubmit="updateProfile(event)">
+            <div class="two-col" id="formFields"></div>
+            <button type="submit">Save Changes</button>
+        </form>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="profile.js"></script>
+</body>
+</html>

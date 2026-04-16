@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart</title>
+    <link rel="stylesheet" href="kalata.css">
+</head>
+<body>
+<header class="header">
+    <h1>La Tavola</h1>
+    <button class="back" onclick="history.back()">← Back</button>
+</header>
+
+<div class="wrap">
+
+    <h2 class="title">Your Order</h2>
+
+ <ul id="list"></ul>
+
+    <div class="totalbox">
+        <h3>Total: <span id="total">0</span> ₾</h3>
+        <button class="checkout">Checkout</button>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="kalata.js"></script>
+</body>
+</html>
